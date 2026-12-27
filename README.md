@@ -23,10 +23,10 @@ The analysis encompasses four country-year observations:
 | File | Description |
 |---|---|
 | [AI_Surplus_Bounds_Calculation.xlsx](./AI_Surplus_Bounds_Calculation.xlsx) | Sectoral input data, Excel formulas, numerical results, and visualization datasets |
-| [greybox_function_curve.webp](./greybox_function_curve.webp) | Theoretical grey-box transfer function |
-| [sectoral_dispersion.webp](./sectoral_dispersion.webp) | Sectoral heterogeneity of AI adoption |
-| [surplus_bounds.webp](./surplus_bounds.webp) | Lower and upper normalized private surplus bounds |
-| [surplus_interval_width.webp](./surplus_interval_width.webp) | Width of the theoretically derived surplus intervals |
+| [greybox_function_curve.png](./greybox_function_curve.png) | Theoretical grey-box transfer function |
+| [sectoral_dispersion.png](./sectoral_dispersion.png) | Sectoral heterogeneity of AI adoption |
+| [surplus_bounds.png](./surplus_bounds.png) | Lower and upper normalized private surplus bounds |
+| [surplus_interval_width.png](./surplus_interval_width.png) | Width of the theoretically derived surplus intervals |
 
 ## 3. Mathematical Framework
 
@@ -111,25 +111,25 @@ These results reproduce the updated normalized surplus bounds reported in Table 
 
 ### 6.1. Grey-Box Transfer Function
 
-![Grey-box transfer function](./greybox_function_curve.webp)
+![Grey-box transfer function](./greybox_function_curve.png)
 
 The theoretical transfer function illustrates the convex relationship between AI adoption and model-implied normalized private surplus.
 
 ### 6.2. Sectoral Heterogeneity of AI Adoption
 
-![Sectoral heterogeneity](./sectoral_dispersion.webp)
+![Sectoral heterogeneity](./sectoral_dispersion.png)
 
 National adoption rates are compared with the minimum and maximum adoption rates across the selected economic sectors.
 
 ### 6.3. Model-Implied Normalized Private Surplus Bounds
 
-![Normalized surplus bounds](./surplus_bounds.webp)
+![Normalized surplus bounds](./surplus_bounds.png)
 
 The graphical representation compares the lower and upper surplus bounds across the four country-year observations.
 
 ### 6.4. Surplus Interval Width
 
-![Surplus interval width](./surplus_interval_width.webp)
+![Surplus interval width](./surplus_interval_width.png)
 
 The interval width provides a model-based measure of the range between the lower and upper theoretical surplus bounds.
 
